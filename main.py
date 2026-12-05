@@ -11,7 +11,7 @@ LINE = "By June 2027, Bitcoin passes $250,000 after AI agents buy $10 billion of
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        # No trailing newline: the file is exactly the 133-char line.
+        # No trailing newline: the file holds exactly the 133-char line.
         f.write(LINE)
 
 if __name__ == "__main__":
